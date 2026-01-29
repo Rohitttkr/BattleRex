@@ -1,0 +1,235 @@
+/* --- Global Styles --- */
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f7f7;
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+    touch-action: manipulation;
+    /* Mobile zoom fix */
+    flex-direction: column;
+}
+
+/* Container for the text */
+.content {
+    text-align: center;
+    max-width: 800px;
+    padding: 0 20px;
+    color: #333333;
+    /* Dark grey text */
+}
+
+/* Heading style */
+.content h1 {
+    font-size: 28px;
+    font-weight: 400;
+    /* Medium weight */
+    margin-bottom: 30px;
+}
+
+/* Paragraph style */
+.content p {
+    font-size: 18px;
+    line-height: 1.4;
+    color: #555555;
+    margin: 0;
+}
+
+gameCanvasHeader {
+    text-align: center;
+    color: #333;
+    font-family: '' 'Segoe UI', Tahoma, Geneva, Verdana, sans-serifl;
+    font-weight: bold;
+    font-style: normal;
+    margin: 20px;
+    font-size: large;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    font-family: '' 'Segoe UI', Tahoma, Geneva, Verdana, sans-serifl;
+    font-weight: bold;
+    font-style: normal;
+    margin: 20px;
+    font-size: medium;
+}
+
+/* --- Canvas (Game Screen) --- */
+#gameCanvas {
+
+    /* width: 95vw; */
+    width: 100;
+    /* Phone ki width ka 95% */
+    max-width: 800px;
+
+    /* min-width: 450px; */
+    /* Desktop par zyada bada na ho */
+    height: auto;
+    /* Aspect ratio maintain rakhega */
+    display: none;
+    /* border-radius: 4px; */
+    background-color: #f7f7f7;
+
+    margin: 0 auto;
+
+
+}
+
+/* --- UI Panels (Menu & Lobby) --- */
+#menu,
+#lobby {
+    width: 90%;
+    max-width: 400px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;  
+    text-align: center;
+}
+
+hr {
+    color: #333;
+    height: 3px;
+}
+
+h1 {
+    color: #535353;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0px;
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+/* --- Inputs & Buttons --- */
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1.8px solid #535353;
+    border-radius: 3%;
+    font-size: 16px;
+    text-transform: uppercase;
+    box-sizing: border-box;
+    /* Padding handling */
+    font-weight: bold;
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+#menu input {
+    color: #333;
+    text-align: center;
+    font-size: 1.2rem;
+
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    font-size: 13px;
+    font-weight: bold;
+    color: white;
+    background-color: #535353;
+    border: none;
+    border-radius: 3px;
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.1s;
+    -webkit-tap-highlight-color: transparent;
+    /* Mobile blue tint fix */
+}
+
+button:active {
+    transform: scale(0.98);
+    background-color: #333;
+}
+
+button#readyBtn {
+    background-color: #4CAF50;
+    /* Ready button green */
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 20px 0;
+}
+
+/* --- Countdown Text --- */
+#countdown {
+    font-size: 80px;
+    color: #535353;
+    margin: 20px 0;
+}
+
+/* --- Responsive Adjustments --- */
+
+/* Mobile Phones (Portrait) */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    #menu,
+    #lobby {
+        padding: 20px;
+    }
+
+    #gameCanvas {
+        width: 100vw;
+    }
+
+    button {
+        padding: 18px;
+        font-size: 20px;
+    }
+
+    /* Aur bade buttons mobile ke liye */
+}
+
+/* Tablets & Desktop */
+@media (min-width: 768px) {
+    #gameCanvas {
+        width: 100vw;
+        height: 250px;
+    }
+
+    button {
+        width: auto;
+        min-width: 150px;
+        margin: 10px 5px;
+    }
+}
+
+
+
+#menu2{
+     width: 80%;
+    max-width: 400px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px -4px rgba(0, 0, 0, 0.12);
+    text-align: center;   
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}
+
+#menu2 input{
+    text-align: center;
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Dino Score Battle</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div id="bgOverlay"></div>
+
+
+    <div id="topBar" style="display:none">
+        <span id="topUsername"></span>
+    </div>
+
+
+    <div id="menu2">
+        <h1>DINO BATTLE</h1>
+        <img id="dinoLogo" src="assets/dino-run-0.png" alt="Dino Logo" style="width: 80px; height: 80px;">
+        <input type="text" id="menu2Input" placeholder="Enter Your Name">
+        <button onclick="submitMenu2()">LET'S PLAY</button>
+        <br><br><br>
+        <br><br><br>
+    </div>
+
+    <br>
+
+    <div class="content" id="menu-content-header">
+        <h1 id="homeUsername"></h1>
+    </div>
+
+    <div id="menu">
+
+        <h1>DINO BATTLE</h1>
+        <button onclick="startSolo()">SOLO MODE</button>
+        <hr>
+        <button onclick="createRoom()">CREATE ROOM</button>
+        <input type="text" id="roomInput" placeholder="ROOM CODE">
+        <button onclick="joinRoom()">JOIN ROOM</button>
+    </div>
+
+    <div id="lobby" style="display:none; text-align:center;">
+    
+    <h2 style="color: #535353; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">SHARE THIS ROOM CODE TO YOUR FRIEND AND TELL HIM TO JOIN</h2>
+        <h2 id="roomDisplay">ROOM: ---</h2>
+        <p id="status">Waiting...</p>
+        <button id="readyBtn" style="display:none;" onclick="sendReady()">READY</button>
+        <h1 id="countdown"></h1>
+    </div>
+
+    <br>
+    <div class="content" id="gameCanvasHeader" style="display: none;">
+        <h1>T-Rex Chrome Dino Game Muntiplayer</h1>
+        <p>
+            T-Rex Dinosaur - a replica of the hidden game from Chrome offline mode. Press <br>
+            Space to start the game online and jump your Dino, use down arrow (&darr;) to duck.
+        </p>
+
+        <h1>GIVE YOUR BEST!</h1>
+
+
+    </div>
+
+    <canvas id="gameCanvas" style="display:none;"></canvas>
+    <button id="rematchBtn" style="display:none;" onclick="sendRematchRequest()">Rematch</button>
+
+
+    <br><br><br><br><br>
+    <footer class="content" id="menu-content-header">
+
+        <p id="appriciate">
+            This Dino Battle game is created by Rohit, a student of Delhi
+            Technological University, featuring fast-paced gameplay, multiplayer action, and classic Chrome Dino
+            inspiration.
+        </p>
+    </footer>
+
+    <div style="display: none;">
+        <img id="dino-run1" src="assets/dino-run-0.png">
+        <img id="dino-run2" src="assets/dino-run-1.png">
+        <img id="cactus-img" src="assets/cactus.png">
+        <img id="ground-img" src="assets/ground.png">
+    </div>
+
+    <button id="logoutBtn" onclick="logout()">Logout</button>
+
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
