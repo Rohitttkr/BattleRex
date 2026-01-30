@@ -36,7 +36,7 @@ app.use(express.urlencoded({ extended: true }));
 
 /// SAVE USER
 app.post('/save-user', (req, res) => {
-    const { userId, userName, userProfile, userHighScore } = req.body;
+    const { userId, userName, userHighScore } = req.body;
 
     if (!userId || !userName) {
         return res.json({ success: false, message: "Missing data" });
